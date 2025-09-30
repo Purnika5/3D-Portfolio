@@ -347,7 +347,7 @@ public class PortfolioApp extends JPanel implements ActionListener, MouseListene
     @Override public void mouseExited(MouseEvent e){}
 
     public static void main(String[] args){
-        JFrame frame = new JFrame("Purnika Portfolio");
+        JFrame frame = new JFrame("3D Portfolio");
         frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         frame.setExtendedState(JFrame.MAXIMIZED_BOTH);
         frame.add(new PortfolioApp());
